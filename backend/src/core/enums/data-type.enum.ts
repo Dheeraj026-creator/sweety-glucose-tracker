@@ -1,0 +1,13 @@
+
+export enum DataType {
+  INT = 'INTEGER',
+  BIGINT = 'BIGINT',
+  VARCHAR = 'VARCHAR',
+  TEXT = 'TEXT',
+  BOOLEAN = 'BOOLEAN',
+  DATE = 'DATE',
+  TIMESTAMP = 'DATE',
+  DECIMAL = 'DECIMAL',
+  SMALLINT = 'SMALLINT',
+  CHAR = 'CHAR',
+}
